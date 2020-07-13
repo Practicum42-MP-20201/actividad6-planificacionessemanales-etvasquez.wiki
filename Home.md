@@ -1,4 +1,4 @@
-**# Planificaciones Semanales**
+# ****Planificaciones Semanales****
 Este repositorio está dedicado a la planificación semanal.
 # Planificación semana 12: 29 de junio al 5 de julio 2020
 
