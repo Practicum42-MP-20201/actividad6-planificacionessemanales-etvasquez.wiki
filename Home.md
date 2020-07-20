@@ -19,4 +19,10 @@ Actividades logradas: Generación y validación json, Escritura de apartado 3.1.
 ![S14](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-etvasquez/blob/master/Planificacion%20S14.PNG)
 
 Hito más importante de la semana: Generación servicio para consumir json, presentar grafo. 
-Actividades logradas:Generación servicio, presentar grafo, Exposición avances tribubal. 
+Actividades logradas:Generación servicio, presentar grafo. 
+
+# Planificación semana 15: 26 al 26 de julio 2020
+
+![](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-etvasquez/blob/master/Planificacion%20S15.PNG)
+
+Hito más importante de la semana: Generación de consultas e intercambio de datos VC, Presentación avances tribunal. 
