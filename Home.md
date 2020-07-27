@@ -32,4 +32,4 @@ Este repositorio está dedicado a la planificación semanal.
 
 ![](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-etvasquez/blob/master/Planificacion%20S16.PNG)
 
-* **Hito más importante de la semana: ** Mejora en las consultas y presentación de grafos. Documentación de la sección propuesta. 
+* **Hito más importante de la semana:** Mejora en las consultas y presentación de grafos. Documentación de la sección propuesta. 
