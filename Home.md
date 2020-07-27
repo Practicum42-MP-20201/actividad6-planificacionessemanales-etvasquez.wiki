@@ -25,8 +25,8 @@ Este repositorio está dedicado a la planificación semanal.
 
 ![](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-etvasquez/blob/master/Planificacion%20S15.PNG)
 
-* **Hito más importante de la semana: **Generación de consultas e intercambio de datos VC, Presentación avances tribunal. 
-* **Actividades logradas:** Presentación de avances de TT ante en tribunal, mejoras en el alcance del TT. 
+* **Hito más importante de la semana:** Generación de consultas e intercambio de datos VC, Presentación avances tribunal. 
+* **Actividades logradas: **Presentación de avances de TT ante en tribunal, mejoras en el alcance del TT. 
 
 # Planificación semana 16: 27 al 02 de agosto 2020
 
